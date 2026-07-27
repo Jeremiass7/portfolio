@@ -550,6 +550,49 @@ a { text-decoration: none; color: inherit; }
 .agenda-slot.purple { background: rgba(123,111,160,0.15); border-color: #7b6fa0; }
 .agenda-slot.orange { background: rgba(196,120,74,0.15); border-color: #c4784a; }
 
+/* SHOP MOCKUP */
+.thumb-shop { background: linear-gradient(135deg, #2b2118, #8a6d3b); }
+
+.shop-mockup {
+  display: flex;
+  flex-direction: column;
+  width: 88%;
+  height: 100px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 0.5px solid rgba(255,255,255,0.15);
+  background: #f5f1ea;
+}
+
+.shop-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 7px;
+  background: #fff;
+  border-bottom: 0.5px solid #e5ded2;
+}
+.shop-logo { height: 7px; width: 30%; background: #8a6d3b; border-radius: 3px; }
+.shop-cart { width: 14px; height: 12px; border-radius: 3px; background: rgba(138,109,59,0.55); }
+
+.shop-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 6px;
+}
+.shop-item {
+  background: #fff;
+  border: 0.5px solid #e5ded2;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.shop-item-img { flex: 1; background: rgba(138,109,59,0.18); }
+.shop-item-price { height: 5px; width: 65%; margin: 3px auto; background: rgba(0,0,0,0.12); border-radius: 2px; }
+
 .tag-muted {
   font-size: 11px;
   padding: 3px 9px;
